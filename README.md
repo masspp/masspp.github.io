@@ -22,7 +22,7 @@ Note that 'Mass++ Ver.4 Gold' has been renamed to 'Mass++4 Ver.1.0.0' upon relea
 #### <ins>Ver.4 (Mass++4) Series (ver.1.0.0 and earlier)</ins> [Download page](https://mspp.ninja/mass4-executable-file-download/) (Windows, macOS, Linux RPM, Linux Debian/Ubuntu versions)
 
 * Mass++4 ver.1.0.0 (a.k.a. Mass++ ver.4 Gold (stable) version)
-  * “Mass++4 ver. 1.0.0” is identical to the version referred to during development as “Mass++ ver.4 Gold (Final Release).”
+  * “Mass++4 ver. 1.0.0” is identical to the version referred to during development as “Mass++ ver.4 Gold (Stable Version/Final Build).”
 * Mass++4 ver.0.2.1 (a.k.a. Mass++ ver.4 beta2)
 * Mass++4 ver.0.2.0 (a.k.a. Mass++ ver.4 beta) 
 * Mass++4 ver.0.1.0 (a.k.a. Mass++ ver.4 alpha)
@@ -51,6 +51,11 @@ Note that 'Mass++ Ver.4 Gold' has been renamed to 'Mass++4 Ver.1.0.0' upon relea
   * [\~Mass++4 ver.0.2.1 (ver.4.0 beta2)](https://github.com/masspp/mspp4)  
   * [Mass++ ver.2.7.5](https://github.com/masspp/mspp2.7.5)
   * Version 2.7.4 is closed-source (source code not publicly available).
+
+
+## Online manual
+* [Quick Manual](https://github.com/masspp/quick_manual/blob/main/Readme.md)
+* [MS Data-link data processing API Manual](https://github.com/masspp/api-sample/blob/main/Readme.md)
 
 
 ## Release notes

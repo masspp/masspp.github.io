@@ -52,7 +52,7 @@
 ## オンラインマニュアル
 
 * [クイックマニュアル](https://github.com/masspp/quick_manual/blob/main/Readme_ja.md)
-* [MS Data-link機能マニュアル](https://github.com/masspp/api-sample/blob/main/Readme.jpn.md)
+* [MS Data-link機能APIマニュアル](https://github.com/masspp/api-sample/blob/main/Readme.jpn.md)
 
 
 ## リリースノート

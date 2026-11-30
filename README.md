@@ -47,7 +47,7 @@ Note that 'Mass++ Ver.4 Gold' has been renamed to 'Mass++4 Ver.1.0.0' upon relea
     * [api-sample](https://github.com/masspp/api-sample) (Sample codes for data processing API)
 
 * previous versions  
-  * [Mass++4 ver.1.0.0 (ver.4.0 Gold (final release))](https://github.com/masspp/mspp4-desktop/releases/tag/v1.0.0)
+  * [Mass++4 ver.1.0.0 (ver.4.0 Gold (stable version/final build))](https://github.com/masspp/mspp4-desktop/releases/tag/v1.0.0)
   * [\~Mass++4 ver.0.2.1 (ver.4.0 beta2)](https://github.com/masspp/mspp4)  
   * [Mass++ ver.2.7.5](https://github.com/masspp/mspp2.7.5)
   * Version 2.7.4 is closed-source (source code not publicly available).

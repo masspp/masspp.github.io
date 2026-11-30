@@ -43,7 +43,7 @@
     * [api-sample](https://github.com/masspp/api-sample) （data processing APIについてのサンプルコード）
 
 * 過去のバージョン  
-  * [\~Mass++4 ver.1.0.0 (ver.4.0 Gold (final release))](https://github.com/masspp/mspp4-desktop/releases/tag/v1.0.0)  
+  * [Mass++4 ver.1.0.0 (ver.4.0 Gold (final release))](https://github.com/masspp/mspp4-desktop/releases/tag/v1.0.0)  
   * [\~Mass++4 ver.0.2.1 (ver.4.0 beta2)](https://github.com/masspp/mspp4)  
   * [Mass++ ver.2.7.5](https://github.com/masspp/mspp2.7.5)
   * ver.2.7.4はクローズドソース（ソースコード非公開）です。

@@ -19,7 +19,7 @@ Note that 'Mass++ Ver.4 Gold' has been renamed to 'Mass++4 Ver.1.0.0' upon relea
 
 ### Previous versions
 
-#### <ins>Ver.4 (Mass++4) Series (ver.0.2.1 and earlier)</ins> [Download page](https://mspp.ninja/mass4-executable-file-download/) (Windows, macOS, Linux RPM, Linux Debian/Ubuntu versions)
+#### <ins>Ver.4 (Mass++4) Series (ver.1.0.0 and earlier)</ins> [Download page](https://mspp.ninja/mass4-executable-file-download/) (Windows, macOS, Linux RPM, Linux Debian/Ubuntu versions)
 
 * Mass++4 ver.1.0.0 (a.k.a. Mass++ ver.4 Gold (stable) version)
   * “Mass++4 ver. 1.0.0” is identical to the version referred to during development as “Mass++ ver.4 Gold (Final Release).”

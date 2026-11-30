@@ -13,13 +13,15 @@
 ### 現行（最新）バージョン
 
 #### <ins>Ver.4（Mass++4）系列（最新ビルド）</ins> [ダウンロードページ](https://mspp.ninja/mass4-%e5%ae%9f%e8%a1%8c%e3%83%95%e3%82%a1%e3%82%a4%e3%83%ab%e3%83%80%e3%82%a6%e3%83%b3%e3%83%ad%e3%83%bc%e3%83%89/) （Windows, macOS, Linux RPM, Linux Debian/Ubuntu版）
- * **Mass++4 ver.1.0.0** （旧名 Mass++ ver.4 Gold（正式版））
-   * Mass++4は「Mass++ ver.4」として開発が進められてきたバージョンで、ver.2.7.4のユーザーがまだ多く混乱を避けるのが望ましいこと、機能的に大きく違いがあることなどから、ソフト名ごと改称したものです。「Mass++4 ver. 1.0.0」は、開発時に「Mass++ ver.4 Gold（正式版）」と呼んでいたバージョンと同一です。現在はこのバージョンのみ開発が行われています。
+ * **Mass++4 ver.1.1.0**
+   * Mass++4は「Mass++ ver.4」として開発が進められてきたバージョンで、ver.2.7.4のユーザーがまだ多く混乱を避けるのが望ましいこと、機能的に大きく違いがあることなどから、ソフト名ごと改称したものです。現在はこのバージョンのみ開発が行われています。
 
 
 ### 過去のバージョン
 
 #### <ins>Ver.4（Mass++4）系列（ver.0.2.1以前）</ins> [ダウンロードページ](https://mspp.ninja/mass4-%e5%ae%9f%e8%a1%8c%e3%83%95%e3%82%a1%e3%82%a4%e3%83%ab%e3%83%80%e3%82%a6%e3%83%b3%e3%83%ad%e3%83%bc%e3%83%89/) （Windows, macOS, Linux RPM, Linux Debian/Ubuntu版）
+ * **Mass++4 ver.1.0.0** （旧名 Mass++ ver.4 Gold（正式版））
+   * 「Mass++4 ver. 1.0.0」は、開発時に「Mass++ ver.4 Gold（正式版）」と呼んでいたバージョンと同一です。
 * **Mass++4 ver.0.2.1** （旧名 Mass++ ver.4 beta2）
 * **Mass++4 ver.0.2.0** （旧名 Mass++ ver.4 beta）
 * **Mass++4 ver.0.1.0** （旧名 Mass++ ver.4 alpha）
@@ -35,20 +37,23 @@
 ## ソースコード・リポジトリ
 
 * 現行（最新）バージョン  
-  * **Mass++4 ver.1.0.0** （旧名  ver. 4.0 Gold（正式版・安定版））  
+  * **Mass++4 ver.1.1.0**  
     * [mspp4-core](https://github.com/masspp/mspp4-core)  
     * [mspp4-desktop](https://github.com/masspp/mspp4-desktop)
     * [api-sample](https://github.com/masspp/api-sample) （data processing APIについてのサンプルコード）
 
 * 過去のバージョン  
+  * [\~Mass++4 ver.1.0.0 (ver.4.0 Gold (final release))](https://github.com/masspp/mspp4-desktop/releases/tag/v1.0.0)  
   * [\~Mass++4 ver.0.2.1 (ver.4.0 beta2)](https://github.com/masspp/mspp4)  
   * [Mass++ ver.2.7.5](https://github.com/masspp/mspp2.7.5)
   * ver.2.7.4はクローズドソース（ソースコード非公開）です。
 
 ## リリースノート
 
+* 2026/11/30: Mass++4 ver.1.1.0　リリース
+  * 機能追加及び簡易マニュアル追加
 * 2026/02/23: Mass++4 ver.1.0.0 (Mass++ ver.4.0 Gold) リリース  
-  * Updated whole system to apply new concept  
+  * 新コンセプトを採用し、システム全体を更新  
   * 基本機能の書き直しと再実装  
 * 2021/12/04: Mass++4 ver.0.2.1 (Mass++ ver.4.0 beta2) リリース  
   * [バグ修正](https://mspp.ninja/2021/12/ver-4-beta2%e3%82%a4%e3%83%b3%e3%82%b9%e3%83%88%e3%83%bc%e3%83%a9%e3%81%ae%e3%83%80%e3%82%a6%e3%83%b3%e3%83%ad%e3%83%bc%e3%83%89%e3%81%8c%e3%81%a7%e3%81%8d%e3%81%be%e3%81%99/) ベータ版に対する修正  
@@ -89,4 +94,4 @@ Mass++ユーザー会のweb ([https://mspp.ninja/](https://mspp.ninja/)) を参�
 
 
 
-Page updated: July 1, 2026
+Page updated: Nov. 30, 2026
